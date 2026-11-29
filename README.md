@@ -122,6 +122,8 @@ With lazy.nvim that is `~/.local/share/nvim/lazy/gruber-darker-renaissance/extra
   in `~/.gitconfig`. diff-so-fancy reads the same colors.
 - herdr: its config cannot include a file, so paste
   `extras/herdr/gruber-darker-renaissance.toml` into `~/.config/herdr/config.toml`.
+- herdr desktop: link `extras/herdr-app/gruber-darker-renaissance.json` into
+  `~/.config/herdr-app/themes/` and pick it in Settings.
 - jq: source `extras/jq/gruber-darker-renaissance.sh` from the shell config.
 - kitty: link `extras/kitty/gruber-darker-renaissance.conf` into
   `~/.config/kitty/themes/` and run `kitten themes`, or `include` it from
