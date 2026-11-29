@@ -24,6 +24,7 @@ for _, name in ipairs({
 	"ghostty",
 	"git",
 	"herdr",
+	"herdr-app",
 	"jq",
 	"kitty",
 	"lazygit",
