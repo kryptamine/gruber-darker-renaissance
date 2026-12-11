@@ -2,12 +2,14 @@
 
 _A dark, minimal Neovim colorscheme based on gruber-darker_
 
-![gruber-darker-renaissance](assets/screenshot.png)
+![gruber-darker-renaissance](assets/banner.png)
 
 A pure black background with near-white names. Each hue has one shade: yellow
 keywords, green strings, niagara blue functions, quartz types and constants,
 warm ash gray comments. The accents share a lightness and saturation range, so
 none of them stands out over the others.
+
+![Rust, Go, TypeScript, Python, Lua and Bash in gruber-darker-renaissance](assets/languages.png)
 
 Needs Neovim 0.10 or newer and nothing else.
 
