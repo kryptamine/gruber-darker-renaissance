@@ -21,8 +21,9 @@ function M.get(c, opts)
 		FzfLuaSearch = "IncSearch",
 		FzfLuaHeaderBind = { fg = c.yellow },
 		FzfLuaHeaderText = { fg = c.quartz },
-		FzfLuaPathLineNr = { fg = c.green },
-		FzfLuaPathColNr = { fg = c.fg_muted },
+		-- Gray, as ripgrep prints them in grep pickers (extras/ripgrep)
+		FzfLuaPathLineNr = { fg = c.gray },
+		FzfLuaPathColNr = { fg = c.gray },
 		FzfLuaBufNr = { fg = c.yellow },
 		FzfLuaBufFlagCur = { fg = c.yellow },
 		FzfLuaBufFlagAlt = { fg = c.niagara },
