@@ -29,6 +29,8 @@ function M.get(c, opts)
 		FzfLuaTabTitle = { fg = c.niagara, bold = opts.bold },
 		FzfLuaTabMarker = { fg = c.yellow, bold = opts.bold },
 		FzfLuaLiveSym = { fg = c.yellow },
+		-- Unset, the query in live pickers (grep) falls back to fzf-lua's pink
+		FzfLuaLivePrompt = { fg = c.fg },
 
 		-- Groups fzf itself is colored with (via `fzf_colors = true`)
 		FzfLuaFzfMatch = { fg = c.yellow, bold = opts.bold },
