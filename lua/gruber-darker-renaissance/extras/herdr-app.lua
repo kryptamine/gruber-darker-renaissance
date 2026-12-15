@@ -18,7 +18,7 @@ function M.render(c, ansi)
 		{ "popover", c.bg_classic },
 		{ "raised", c.bg1 },
 		{ "hover", c.bg1 },
-		{ "selected", c.bg1_5 },
+		{ "selected", c.bg_selected },
 		{ "border", c.border },
 		{ "input", c.bg4 },
 		{ "muted", c.quartz },

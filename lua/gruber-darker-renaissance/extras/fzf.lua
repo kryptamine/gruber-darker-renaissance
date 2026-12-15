@@ -15,7 +15,7 @@ function M.render(c)
 		c.fg,
 		c.yellow,
 		c.fg1,
-		c.bg1,
+		c.bg_selected,
 		c.yellow,
 		c.gray,
 		c.yellow,

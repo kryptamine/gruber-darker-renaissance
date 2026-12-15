@@ -7,7 +7,7 @@ name = "terminal"
 [theme.custom]
 accent = "#efd45b"
 panel_bg = "#000000"
-active_row_bg = "#1e1e1e"
+active_row_bg = "#282828"
 # Left unset, it falls back to the background and the sidebar cursor vanishes
 selection_bg = "#555555"
 surface_dim = "#000000"

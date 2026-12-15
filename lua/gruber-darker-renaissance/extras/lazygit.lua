@@ -29,7 +29,7 @@ gui:
 		c.fg_gutter,
 		c.niagara,
 		c.niagara,
-		c.bg1,
+		c.bg_selected,
 		c.bg_classic,
 		c.black,
 		c.niagara,
