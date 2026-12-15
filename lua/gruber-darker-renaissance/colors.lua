@@ -36,7 +36,7 @@ local M = {}
 ---@field cursor string
 ---@field syntax GruberDarkerRenaissanceSyntaxColors
 ---@field diag { error: string, warn: string, info: string, hint: string, ok: string }
----@field git { add: string, change: string, delete: string }
+---@field git { add: string, change: string, delete: string, untracked: string }
 ---@field git_staged { add: string, change: string, delete: string } Signs of staged hunks
 ---@field diff { add: string, change: string, delete: string, text: string } Line backgrounds
 
@@ -97,6 +97,7 @@ function M.setup(opts)
 		add = c.green,
 		change = c.yellow,
 		delete = c.red,
+		untracked = c.gray,
 	}
 
 	c.git_staged = {

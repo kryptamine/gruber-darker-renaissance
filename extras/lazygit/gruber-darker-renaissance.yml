@@ -13,7 +13,7 @@ gui:
     cherryPickedCommitBgColor: ["#9fb2d6"]
     markedBaseCommitFgColor: ["#000000"]
     markedBaseCommitBgColor: ["#efd45b"]
-    unstagedChangesColor: ["#d64c4b"]
+    unstagedChangesColor: ["#efd45b"]
     defaultFgColor: ["#d2d2cc"]
     # Without this lazygit hashes each author to an arbitrary truecolor
     authorColors:

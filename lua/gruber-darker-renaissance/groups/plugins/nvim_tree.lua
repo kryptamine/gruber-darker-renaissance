@@ -18,7 +18,7 @@ function M.get(c, opts)
 		NvimTreeGitDeletedIcon = { fg = c.git.delete },
 		NvimTreeGitDirtyIcon = { fg = c.git.change },
 		NvimTreeGitMergeIcon = { fg = c.red },
-		NvimTreeGitNewIcon = { fg = c.git.add },
+		NvimTreeGitNewIcon = { fg = c.git.untracked },
 		NvimTreeGitRenamedIcon = { fg = c.git.change },
 		NvimTreeGitStagedIcon = { fg = c.git_staged.add },
 	}
