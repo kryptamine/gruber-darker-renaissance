@@ -62,8 +62,8 @@ function M.get(c, opts)
 		WildMenu = { fg = c.black, bg = c.yellow },
 		QuickFixLine = { bg = c.bg_visual, bold = opts.bold },
 
-		Search = { fg = c.black, bg = c.niagara },
-		IncSearch = { fg = c.black, bg = c.fg1 },
+		Search = { fg = c.black, bg = c.yellow },
+		IncSearch = { fg = c.black, bg = c.brown },
 		CurSearch = "IncSearch",
 
 		SpellBad = { sp = c.red, undercurl = opts.undercurl },
