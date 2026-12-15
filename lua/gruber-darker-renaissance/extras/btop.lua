@@ -63,7 +63,7 @@ theme[process_end]="%s"]]):format(
 		c.fg,
 		c.fg,
 		c.yellow,
-		c.bg1,
+		c.bg_selected,
 		c.yellow,
 		c.bg4,
 		c.gray,

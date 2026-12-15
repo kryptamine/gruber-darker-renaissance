@@ -33,7 +33,7 @@ teal = "%s"
 peach = "%s"]]):format(
 		c.yellow,
 		c.bg,
-		c.bg1,
+		c.bg_selected,
 		c.bg4,
 		c.bg,
 		c.bg_classic,

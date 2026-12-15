@@ -54,13 +54,13 @@ function M.get(c, opts)
 		Question = { fg = c.niagara },
 
 		Pmenu = { fg = c.fg, bg = c.bg_popup },
-		PmenuSel = { fg = c.fg, bg = c.bg_visual },
+		PmenuSel = { fg = c.fg, bg = c.bg_selected },
 		PmenuMatch = { fg = c.yellow, bold = opts.bold },
 		PmenuExtra = { fg = c.fg_muted, bg = c.bg_popup },
 		PmenuSbar = { bg = c.bg_popup },
 		PmenuThumb = { bg = c.bg4 },
 		WildMenu = { fg = c.black, bg = c.yellow },
-		QuickFixLine = { bg = c.bg_visual, bold = opts.bold },
+		QuickFixLine = { bg = c.bg_selected, bold = opts.bold },
 
 		Search = { fg = c.black, bg = c.yellow },
 		IncSearch = { fg = c.black, bg = c.brown },

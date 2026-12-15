@@ -9,7 +9,8 @@ function M.get(c, opts)
 		TelescopeBorder = { fg = c.border, bg = c.bg_float },
 		TelescopeTitle = { fg = c.black, bg = c.yellow },
 		TelescopePromptPrefix = { fg = c.yellow },
-		TelescopeSelectionCaret = { fg = c.yellow, bg = c.bg_visual },
+		TelescopeSelection = { bg = c.bg_selected },
+		TelescopeSelectionCaret = { fg = c.yellow, bg = c.bg_selected },
 		TelescopeMultiSelection = { fg = c.yellow },
 		TelescopeMatching = { fg = c.yellow, bold = opts.bold },
 

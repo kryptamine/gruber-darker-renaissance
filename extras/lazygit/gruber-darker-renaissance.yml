@@ -7,7 +7,7 @@ gui:
     inactiveBorderColor: ["#555555"]
     searchingActiveBorderColor: ["#9fb2d6", bold]
     optionsTextColor: ["#9fb2d6"]
-    selectedLineBgColor: ["#1e1e1e"]
+    selectedLineBgColor: ["#282828"]
     inactiveViewSelectedLineBgColor: ["#181818"]
     cherryPickedCommitFgColor: ["#000000"]
     cherryPickedCommitBgColor: ["#9fb2d6"]

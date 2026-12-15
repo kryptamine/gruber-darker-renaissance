@@ -17,7 +17,7 @@ function M.get(c, opts)
 		FzfLuaPreviewTitle = title,
 		FzfLuaDirPart = "NonText",
 		FzfLuaFilePart = { fg = c.fg },
-		FzfLuaCursorLine = "CursorLine",
+		FzfLuaCursorLine = { bg = c.bg_selected },
 		FzfLuaSearch = "IncSearch",
 		FzfLuaHeaderBind = { fg = c.yellow },
 		FzfLuaHeaderText = { fg = c.quartz },
