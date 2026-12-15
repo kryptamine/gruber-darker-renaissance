@@ -20,7 +20,7 @@ function M.get(c, opts)
 		NeoTreeFileStatsHeader = { fg = c.fg_muted, bold = opts.bold },
 
 		NeoTreeGitConflict = { fg = c.red, bold = opts.bold },
-		NeoTreeGitUntracked = { fg = c.git.add },
+		NeoTreeGitUntracked = { fg = c.git.untracked },
 
 		NeoTreeTabActive = { fg = c.yellow, bold = opts.bold },
 		NeoTreeTabInactive = { fg = c.fg_muted, bg = c.bg1 },

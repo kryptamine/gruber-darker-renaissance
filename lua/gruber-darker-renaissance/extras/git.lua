@@ -40,8 +40,8 @@ function M.render(c)
 		c.git.add,
 		c.diff.add,
 		c.git.add,
-		c.red,
-		c.brown,
+		c.git.change,
+		c.git.untracked,
 		c.yellow
 	)
 end

@@ -35,7 +35,7 @@ gui:
 		c.niagara,
 		c.black,
 		c.yellow,
-		c.git.delete,
+		c.git.change,
 		c.fg,
 		c.quartz
 	)

@@ -12,7 +12,7 @@ function M.get(c, opts)
 		Modified = c.git.change,
 		Deleted = c.git.delete,
 		Renamed = c.niagara,
-		Untracked = c.git.add,
+		Untracked = c.git.untracked,
 		Ignored = c.bg4,
 	}
 	for status, color in pairs(git) do

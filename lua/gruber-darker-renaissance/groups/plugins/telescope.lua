@@ -23,7 +23,7 @@ function M.get(c, opts)
 		TelescopeResultsDiffAdd = { fg = c.git.add },
 		TelescopeResultsDiffChange = { fg = c.git.change },
 		TelescopeResultsDiffDelete = { fg = c.git.delete },
-		TelescopeResultsDiffUntracked = { fg = c.fg_muted },
+		TelescopeResultsDiffUntracked = { fg = c.git.untracked },
 	}
 end
 

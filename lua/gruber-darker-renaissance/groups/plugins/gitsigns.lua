@@ -9,6 +9,7 @@ function M.get(c, opts)
 		GitSignsAdd = "Added",
 		GitSignsChange = "Changed",
 		GitSignsDelete = "Removed",
+		GitSignsUntracked = { fg = c.git.untracked },
 		GitSignsDiffStaged = { fg = c.gray },
 	}
 

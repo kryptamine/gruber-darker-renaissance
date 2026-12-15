@@ -16,6 +16,6 @@
 	newHighlight = "#8ac568" "#1b2e12"
 [color "status"]
 	added = "#8ac568"
-	changed = "#d64c4b"
-	untracked = "#cc8c3c"
+	changed = "#efd45b"
+	untracked = "#8c8c8c"
 	branch = "#efd45b"
