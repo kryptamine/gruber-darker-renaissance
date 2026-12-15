@@ -23,9 +23,9 @@ function M.render(c)
 		c.green,
 		c.wisteria,
 		c.niagara,
-		c.bg4,
+		c.border,
 		c.gray,
-		c.bg4,
+		c.border,
 		c.bg4,
 		c.fg
 	)

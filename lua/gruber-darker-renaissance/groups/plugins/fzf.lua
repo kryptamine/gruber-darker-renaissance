@@ -6,7 +6,7 @@ local M = {}
 ---@return GruberDarkerRenaissanceHighlights
 function M.get(c, opts)
 	local title = { fg = c.black, bg = c.yellow }
-	local border = { fg = c.bg1_5, bg = c.bg }
+	local border = { fg = c.border, bg = c.bg }
 
 	return {
 		FzfLuaNormal = { fg = c.fg, bg = c.bg },
@@ -42,7 +42,7 @@ function M.get(c, opts)
 		FzfLuaFzfSpinner = { fg = c.yellow },
 		FzfLuaFzfHeader = { fg = c.quartz },
 		FzfLuaFzfGutter = { bg = c.bg },
-		FzfLuaFzfSeparator = { fg = c.bg1_5 },
+		FzfLuaFzfSeparator = { fg = c.border },
 		FzfLuaFzfScrollbar = { fg = c.bg4 },
 	}
 end
