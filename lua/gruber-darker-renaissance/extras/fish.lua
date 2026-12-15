@@ -66,7 +66,7 @@ fish_pager_color_selected_background --background=%s]]):format(
 		h(c.bg_visual),
 		h(c.yellow),
 		h(c.fg),
-		h(c.fg_muted),
+		h(c.gray),
 		h(c.black),
 		h(c.yellow),
 		h(c.bg_selected)
