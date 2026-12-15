@@ -11,6 +11,7 @@ function M.get(c, opts)
 		NormalSB = { fg = c.fg, bg = c.bg_sidebar },
 		NormalFloat = { fg = c.fg, bg = c.bg_float },
 		FloatBorder = { fg = c.border },
+		FloatTitle = { fg = c.yellow },
 
 		Cursor = { bg = c.cursor },
 		lCursor = { bg = c.cursor },
