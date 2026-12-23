@@ -95,58 +95,32 @@ read best with a border: set `vim.o.winborder` or the plugin's own `border`.
 
 ## Extras
 
-Themes for other tools, generated from the same palette, are in `extras/`.
-With lazy.nvim that is `~/.local/share/nvim/lazy/gruber-darker-renaissance/extras/`.
+Themes for other tools, generated from the same palette. Wherever a tool asks
+for a theme name, it is `gruber-darker-renaissance`.
 
-- Alacritty: link `extras/alacritty/gruber-darker-renaissance.toml` somewhere and add
-  it to `general.import` in `alacritty.toml`.
-- btop: link `extras/btop/gruber-darker-renaissance.theme` into
-  `~/.config/btop/themes/` and set `color_theme = "gruber-darker-renaissance"`.
-- Claude Code: link `extras/claude-code/gruber-darker-renaissance.json` into
-  `~/.claude/themes/` and set `"theme": "custom:gruber-darker-renaissance"` in
-  `settings.json`.
-- claude-hud: merge `extras/claude-hud/gruber-darker-renaissance.json` into its
-  `config.json`.
-- delta: add `extras/delta/gruber-darker-renaissance.gitconfig` to `include.path`
-  in `~/.gitconfig` and set `features = gruber-darker-renaissance` under `[delta]`.
-- eza: link `extras/eza/gruber-darker-renaissance.yml` to
-  `~/.config/eza/theme.yml` and unset `EZA_COLORS`, which overrides it.
-- fish: link `extras/fish/gruber-darker-renaissance.theme` into
-  `~/.config/fish/themes/` and add `fish_config theme choose
-  gruber-darker-renaissance` to `config.fish`.
-- foot (1.24+): add `include=` with the path to
-  `extras/foot/gruber-darker-renaissance.ini` to `foot.ini`.
-- fzf (0.48+): point `FZF_DEFAULT_OPTS_FILE` at
-  `extras/fzf/gruber-darker-renaissance.txt`.
-- Ghostty: link `extras/ghostty/gruber-darker-renaissance` into
-  `~/.config/ghostty/themes/` and set `theme = gruber-darker-renaissance`.
-- git: add `extras/git/gruber-darker-renaissance.gitconfig` to `include.path`
-  in `~/.gitconfig`. diff-so-fancy reads the same colors.
-- herdr: its config cannot include a file, so paste
-  `extras/herdr/gruber-darker-renaissance.toml` into `~/.config/herdr/config.toml`.
-- herdr desktop: link `extras/herdr-app/gruber-darker-renaissance.json` into
-  `~/.config/herdr-app/themes/` and pick it in Settings.
-- jq: source `extras/jq/gruber-darker-renaissance.sh` from the shell config.
-- kitty: link `extras/kitty/gruber-darker-renaissance.conf` into
-  `~/.config/kitty/themes/` and run `kitten themes`, or `include` it from
-  `kitty.conf`.
-- lazygit: add `extras/lazygit/gruber-darker-renaissance.yml` to
-  `LG_CONFIG_FILE`, which takes a comma-separated list of config files.
-- ripgrep: point `RIPGREP_CONFIG_PATH` at
-  `extras/ripgrep/gruber-darker-renaissance.conf`, or copy its lines into the
-  config file it already points at.
-- starship: its config cannot include a file, so paste
-  `extras/starship/gruber-darker-renaissance.toml` into `starship.toml` and set
-  `palette = "gruber-darker-renaissance"`.
-- vivid: link `extras/vivid/gruber-darker-renaissance.yml` into
-  `~/.config/vivid/themes/` and set `LS_COLORS` from
-  `vivid generate gruber-darker-renaissance`.
-- Windows Terminal: copy `extras/windows-terminal/gruber-darker-renaissance.json`
-  into `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\gruber-darker-renaissance\`
-  and pick "Gruber Darker Renaissance" in the color schemes.
-- yazi: link the `extras/yazi/gruber-darker-renaissance.yazi` directory into
-  `~/.config/yazi/flavors/` and set `dark = "gruber-darker-renaissance"` under
-  `[flavor]` in `theme.toml`.
+| Tool | Setup |
+|---|---|
+| [Alacritty](extras/alacritty) | `general.import` in `alacritty.toml` |
+| [btop](extras/btop) | link into `~/.config/btop/themes/`, set `color_theme` |
+| [Claude Code](extras/claude-code) | link into `~/.claude/themes/`, set `"theme": "custom:gruber-darker-renaissance"` |
+| [claude-hud](extras/claude-hud) | merge into its `config.json` |
+| [delta](extras/delta) | git `include.path`, then `features = gruber-darker-renaissance` under `[delta]` |
+| [eza](extras/eza) | link to `~/.config/eza/theme.yml`, unset `EZA_COLORS` |
+| [fish](extras/fish) | link into `~/.config/fish/themes/`, run `fish_config theme choose` |
+| [foot 1.24+](extras/foot) | `include=` in `foot.ini` |
+| [fzf 0.48+](extras/fzf) | `FZF_DEFAULT_OPTS_FILE` |
+| [Ghostty](extras/ghostty) | link into `~/.config/ghostty/themes/`, set `theme` |
+| [git, diff-so-fancy](extras/git) | git `include.path` |
+| [herdr](extras/herdr) | paste into `~/.config/herdr/config.toml` |
+| [herdr desktop](extras/herdr-app) | link into `~/.config/herdr-app/themes/`, pick in Settings |
+| [jq](extras/jq) | source from the shell config |
+| [kitty](extras/kitty) | `include` in `kitty.conf` |
+| [lazygit](extras/lazygit) | add to `LG_CONFIG_FILE`, comma-separated |
+| [ripgrep](extras/ripgrep) | `RIPGREP_CONFIG_PATH` |
+| [starship](extras/starship) | paste into `starship.toml`, set `palette` |
+| [vivid](extras/vivid) | link into `~/.config/vivid/themes/`, set `LS_COLORS` from `vivid generate` |
+| [Windows Terminal](extras/windows-terminal) | copy into `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\gruber-darker-renaissance\` |
+| [yazi](extras/yazi) | link the `.yazi` directory into `~/.config/yazi/flavors/`, set `dark` under `[flavor]` |
 
 ## Credits
 
