@@ -144,6 +144,9 @@ With lazy.nvim that is `~/.local/share/nvim/lazy/gruber-darker-renaissance/extra
 - Windows Terminal: copy `extras/windows-terminal/gruber-darker-renaissance.json`
   into `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\gruber-darker-renaissance\`
   and pick "Gruber Darker Renaissance" in the color schemes.
+- yazi: link the `extras/yazi/gruber-darker-renaissance.yazi` directory into
+  `~/.config/yazi/flavors/` and set `dark = "gruber-darker-renaissance"` under
+  `[flavor]` in `theme.toml`.
 
 ## Credits
 
