@@ -32,6 +32,7 @@ for _, name in ipairs({
 	"starship",
 	"vivid",
 	"windows-terminal",
+	"yazi",
 }) do
 	local extra = require("gruber-darker-renaissance.extras." .. name)
 	local path = "extras/" .. extra.path
